@@ -1,1 +1,1 @@
-Welcome to the IGME-470 wiki!
+Welcome to my Physical Computing and Alternate Interfaces Blog! Here you can view various blog posts of mine regarding various things I build or read about trending technologies. 
