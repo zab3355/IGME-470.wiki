@@ -5,19 +5,20 @@ I wanted to create a circuit that had a Digital LED, as well as 2 regular LEDS t
 I have yet to test if this works as I'm in the process of getting another Arduino.
 
 # First LED
-Here's an example of a circuit that is able to have an LED light up. When the switch is activated, the LED will light up.
+Here's an example of a circuit that should have an LED light up when the switch activates:
 
-![Arduino-First-LED](https://lh3.googleusercontent.com/YHR9W6wU7w-lSgKYleSVAZzsysoGBHcBpASNDKRfhOZTkvkLDWDD9oigs8s0us94f0035OTTGOz4z149B8AXDPEE4ub3_wAsKR7JVbmQ4mdKQuMzMfz4bOoaTjsk71TVFCmejwO9AWdpi1ND6qWc_MXj6VJukF73Qu_X5XoV6rwt8VaOqCvJm5IhC_LkjX8SdbUdT8bk4CHi6E3fKZ3lWlH0ACNorcHKCh3boO536qDubq32hxPJCCZ9_oRfhT6cIOP1eRlfUGZQA3vc1Kp5A14nLPLEokEY4V-4TU2H6bGEW6GQPp-rC3IyKxW9ARXM7XA6SV4QdEzTehReyzoeYs9Pnu0e30_Awwyys3WW3uUTFNBV_cyA5puqy48COhaidTW_u2rxJVo1MHr3ha-wXSvzVfCs7IfLbu9mD5e7UeDJBa8GOYliavQHDFWeu3oRJh9Ow4BaL8VS9R9-o9EY6n5cQTfK79oO6wHWuCG6zW9BXW_KLsM-CI1E1tkioT0eQN9qBbdikpVPy8IIv7FjpdCmy-qtzpJBcYg32CJM-KXIVhGEMdypVFROFsanNag_Pj0ex7nwETy0P3GYH3__X-PnTDKhodp6opzvCR9JGGU6mJLrCGICKgGUmflSvMVSH_4MDDSz5QC6vj7tzYaY2XL3T99sqjJbk11MxEV2ZQOCWHYOS55R_Yu_tYE=w1174-h880-no?authuser=5)
+![Arduino-First-LED](https://github.com/zab3355/IGME-470/blob/main/screenshots/inClassCircuit.jpg)
 
 # Digital Ins and Outs Circuit
+Here's my circuit for Digital In's and Out's:
 ![Arduino-LED-Circuit](https://github.com/zab3355/IGME-470/blob/main/screenshots/assignment1.png)
 
 # Code
 ## Sources 
-[http://www.arduino.cc/en/Tutorial/Button](http://www.arduino.cc/en/Tutorial/Button)
+[http://www.arduino.cc/en/Tutorial/Button](http://www.arduino.cc/en/Tutorial/Button)`
 [https://www.circuitbasics.com/arduino-basics-controlling-led/](https://www.circuitbasics.com/arduino-basics-controlling-led/)
 
-`// constants won't change. They're used here to set pin numbers: 
+```// constants won't change. They're used here to set pin numbers: 
 const int buttonPin = 1;     // the number of the pushbutton pin
 const int buttonPin2 = 2;     // the number of the pushbutton pin
 const int ledPin =  5;      // the number of the LED pin
@@ -56,4 +57,4 @@ void loop() {
     digitalWrite(ledPin2, LOW);
     delay(1000); 
   }
-}`
+}
