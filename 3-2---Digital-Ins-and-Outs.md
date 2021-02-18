@@ -1,7 +1,7 @@
 # About
 I wanted to create a circuit that had a Digital LED, as well as 2 regular LEDS that would light up dependent on which switch is pressed. These LED's would blink for 1000ms in a loop until the switch is turned off. 
 
-###Note
+### Note
 I have yet to test if this works as I'm in the process of getting another Arduino.
 
 # First LED
