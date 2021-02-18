@@ -10,7 +10,8 @@ Here's an example of a circuit that is able to have an LED light up. When the sw
 ![Arduino-First-LED](https://lh3.googleusercontent.com/YHR9W6wU7w-lSgKYleSVAZzsysoGBHcBpASNDKRfhOZTkvkLDWDD9oigs8s0us94f0035OTTGOz4z149B8AXDPEE4ub3_wAsKR7JVbmQ4mdKQuMzMfz4bOoaTjsk71TVFCmejwO9AWdpi1ND6qWc_MXj6VJukF73Qu_X5XoV6rwt8VaOqCvJm5IhC_LkjX8SdbUdT8bk4CHi6E3fKZ3lWlH0ACNorcHKCh3boO536qDubq32hxPJCCZ9_oRfhT6cIOP1eRlfUGZQA3vc1Kp5A14nLPLEokEY4V-4TU2H6bGEW6GQPp-rC3IyKxW9ARXM7XA6SV4QdEzTehReyzoeYs9Pnu0e30_Awwyys3WW3uUTFNBV_cyA5puqy48COhaidTW_u2rxJVo1MHr3ha-wXSvzVfCs7IfLbu9mD5e7UeDJBa8GOYliavQHDFWeu3oRJh9Ow4BaL8VS9R9-o9EY6n5cQTfK79oO6wHWuCG6zW9BXW_KLsM-CI1E1tkioT0eQN9qBbdikpVPy8IIv7FjpdCmy-qtzpJBcYg32CJM-KXIVhGEMdypVFROFsanNag_Pj0ex7nwETy0P3GYH3__X-PnTDKhodp6opzvCR9JGGU6mJLrCGICKgGUmflSvMVSH_4MDDSz5QC6vj7tzYaY2XL3T99sqjJbk11MxEV2ZQOCWHYOS55R_Yu_tYE=w1174-h880-no?authuser=5)
 
 # Digital Ins and Outs Circuit
-![Arduino-LED-Circuit](https://imgur.com/qWmfHA9)
+<img src="https://imgur.com/qWmfHA9" width="800" />
+![Arduino-LED-Circuit](/screenshots/assignment1.png)
 
 # Code
 ## Sources 
