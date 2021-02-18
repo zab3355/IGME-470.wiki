@@ -15,8 +15,8 @@ Here's my circuit for Digital In's and Out's:
 
 # Code
 ## Sources 
-[http://www.arduino.cc/en/Tutorial/Button](http://www.arduino.cc/en/Tutorial/Button)`
-[https://www.circuitbasics.com/arduino-basics-controlling-led/](https://www.circuitbasics.com/arduino-basics-controlling-led/)
+* [http://www.arduino.cc/en/Tutorial/Button](http://www.arduino.cc/en/Tutorial/Button)`
+* [https://www.circuitbasics.com/arduino-basics-controlling-led/](https://www.circuitbasics.com/arduino-basics-controlling-led/)
 
 ```// constants won't change. They're used here to set pin numbers: 
 const int buttonPin = 1;     // the number of the pushbutton pin
