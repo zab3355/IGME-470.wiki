@@ -36,21 +36,20 @@ _Red on Dare and right white LED lights up, Serial prints output_
 ## Code
 ## Citations
 * Arduino - Button Pin Tutorial
-* Arduino - 
 * [https://www.programmingelectronics.com/tutorial-17-using-a-button-old-version/](https://www.programmingelectronics.com/tutorial-17-using-a-button-old-version/)
 
 ```// constants won't change. They're used here to set pin numbers:
 const int ledPinWhiteLeft =  2;  
 const int ledPinGreen = 3; 
 const int ledPinWhiteRight = 4;
-const int ledPinRed = 4;
+const int ledPinRed = 5;
 
-const int ButtonPinYellow = 15;
-const int ButtonPinRed = 16;
+const int ButtonPinYellow = 6;
+const int ButtonPinTouch = 7;
 
 // variables will change:
-int buttonStateYellow = 0;         // variable for reading the pushbutton status
-int buttonStateRed = 0; 
+int buttonStateYellow = 0;
+int buttonStateTouch = 0; 
 
 void setup() {
   // initialize the LED pin as an output:
@@ -59,38 +58,48 @@ void setup() {
   pinMode(ledPinWhiteRight, OUTPUT);
   pinMode(ledPinRed, OUTPUT);
 
-  
   pinMode(ButtonPinYellow, INPUT);
-  pinMode(ButtonPinRed, INPUT);
+  pinMode(ButtonPinTouch, INPUT);
+
+  Serial.begin(9600);
 }
 
 void loop() {
   // read the state of the pushbutton value:
   buttonStateYellow = digitalRead(ButtonPinYellow);
-  buttonStateRed = digitalRead(ButtonPinRed);
-  
+  buttonStateTouch = digitalRead(ButtonPinTouch);
   // check if the pushbutton is pressed. If it is, the buttonState is HIGH:
+
   if (buttonStateYellow == HIGH) {
     // turn LED on:
     digitalWrite(ledPinWhiteLeft, HIGH);
     digitalWrite(ledPinGreen, HIGH);
-    delay(1000);
+
     digitalWrite(ledPinWhiteRight, LOW);
     digitalWrite(ledPinRed, LOW);
+
+    Serial.println(buttonStateYellow);
+    buttonStateYellow = 0;
     
-  } else if (buttonStateRed == HIGH) {
+  } 
+  else if (buttonStateTouch == HIGH){
     digitalWrite(ledPinWhiteRight, HIGH);
     digitalWrite(ledPinRed, HIGH);
-    delay(1000);
+
     digitalWrite(ledPinWhiteLeft, LOW);
     digitalWrite(ledPinGreen, LOW);
+
+    Serial.println(buttonStateTouch);
+    buttonStateTouch = 0;
+        
   } else {
     // turn LEDs off:
     digitalWrite(ledPinWhiteRight, LOW);
     digitalWrite(ledPinRed, LOW);
     digitalWrite(ledPinWhiteLeft, LOW);
     digitalWrite(ledPinGreen, LOW);
+    delay(1000);
+    buttonStateYellow = 1;
+    buttonStateTouch = 1;
   }
 }
-
-
