@@ -27,7 +27,7 @@ For the future I will definitely work on the organization of the parts on my bre
 ![LED behavior if button pressed on truth.](https://github.com/zab3355/IGME-470/blob/main/project1/TruthLED.png)
 _Green on truth and left white LED lights up, Serial prints output_
 
-![LED behavior if Dare is selected.](https://github.com/zab3355/IGME-470/blob/main/project1/FalseLED.png)
+![LED behavior if Lie is selected.](https://github.com/zab3355/IGME-470/blob/main/project1/FalseLED.png)
 _Red on Dare and right white LED lights up, Serial prints output_
 
 ### Fritzing
