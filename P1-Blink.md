@@ -25,6 +25,11 @@ For the future I will definitely work on the organization of the parts on my bre
 
 
 ## Code
+## Citations
+* Arduino - Button Pin Tutorial
+* Arduino - 
+* [https://www.programmingelectronics.com/tutorial-17-using-a-button-old-version/](https://www.programmingelectronics.com/tutorial-17-using-a-button-old-version/)
+
 ```// constants won't change. They're used here to set pin numbers:
 const int ledPinWhiteLeft =  2;  
 const int ledPinGreen = 3; 
@@ -77,12 +82,6 @@ void loop() {
     digitalWrite(ledPinWhiteLeft, LOW);
     digitalWrite(ledPinGreen, LOW);
   }
-}``
-
-## Citations
-* Arduino - Button Pin Tutorial
-* Arduino - 
-* [https://www.programmingelectronics.com/tutorial-17-using-a-button-old-version/](https://www.programmingelectronics.com/tutorial-17-using-a-button-old-version/)
-
+}
 
 
