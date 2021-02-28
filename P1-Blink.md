@@ -25,7 +25,7 @@ For the future I will definitely work on the organization of the parts on my bre
 
 
 ## Code
-`// constants won't change. They're used here to set pin numbers:
+```// constants won't change. They're used here to set pin numbers:
 const int ledPinWhiteLeft =  2;  
 const int ledPinGreen = 3; 
 const int ledPinWhiteRight = 4;
@@ -77,7 +77,7 @@ void loop() {
     digitalWrite(ledPinWhiteLeft, LOW);
     digitalWrite(ledPinGreen, LOW);
   }
-}`
+}
 
 ## Citations
 * Arduino - Button Pin Tutorial
