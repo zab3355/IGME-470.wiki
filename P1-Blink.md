@@ -77,7 +77,7 @@ void loop() {
     digitalWrite(ledPinWhiteLeft, LOW);
     digitalWrite(ledPinGreen, LOW);
   }
-}```
+}``
 
 ## Citations
 * Arduino - Button Pin Tutorial
