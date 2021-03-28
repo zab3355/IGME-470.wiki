@@ -7,21 +7,26 @@ To develop this I had to first make sure my breadboard was in check and that my 
 ### Board based upon lecture
 ![Class-Setup-with-Motor](https://github.com/zab3355/IGME-470/blob/main/project2/images/Screenshot_1.png)
 
-Next I wanted to configure this to include LED's as well and have these working and programmed into their proper ports on the Arduino. I also was figuring out features or parts that I should add at this point.
+Next I wanted to configure this to include LED's as well and have these working and programmed into their proper ports on the Arduino. I also was figuring out features or parts that I should add at this point. I decided to create an idea for an audio sensor, sensing how loud my music would get in the house. This is activated by the push of the push button! I decided to get to work on my circuit.
 
-I then decided to 
+![Process_photo2_circuit](https://github.com/zab3355/IGME-470/blob/main/project2/images/Screenshot_2.png)
 
 # Narrative, Issues, Discoveries & Results
-I was able to 
+I then decided to get the LED's to light up based off of noise. I was having trouble at first getting the mic to pick up to noise, which is shown by the red LED. The red LED means little noise, the white LED means your noise is at an ok level and the green LED means to turn it down.
+
+![Working_LED-circuit](https://github.com/zab3355/IGME-470/blob/main/project2/images/Screenshot_3.png)
+
+After this I was hard at work trying to get the sound sensor/mic to respond to sound upon a button press and to change the LED color dependent on how loud my music was getting.
 
 # Result
 ### Fritzing
-
+![Fritzing Diagram](https://github.com/zab3355/IGME-470/blob/main/project2/images/BreadBoardWiringProject2.jpg)
 
 ### Board
 
 
 # Code
+
 
 # Citations
 * Arduino Sound Sensor Lecture
