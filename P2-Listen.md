@@ -38,7 +38,8 @@ After this I was hard at work trying to get the sound sensor/mic to respond to s
 * Code from class
 
 # Code
-```const int ledPinRed = 3;     
+```/* LED connected to digital pins */
+const int ledPinRed = 3;     
 const int ledPinWhite = 4; 
 const int ledPinGreen = 5; 
 
