@@ -1,4 +1,6 @@
 # Goal
+I originally had the idea of possibly using my guitar to read specific frequencies and show the colors of LED's to show the different frequencies, but due to time and trouble with my sound sensor I scaled down my idea to be a noise detector.
+
 The goal with this project was to be able to hear the sounds of a how loud my music gets. If my music is playing super loud, it will have the green light, light up and if playing on a mid noise level, the white LED should light up and a red LED if there's little noise. This would also appear on the serial monitor accordingly using the sound sensor.
 
 
