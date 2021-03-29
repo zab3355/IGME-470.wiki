@@ -72,9 +72,11 @@ void loop() {
     sensorReading = analogRead(mic);
     buttonState = digitalRead(buttonPin);
     sensorReadOver = analogRead(sensorReading);
-    // read the mic and always send it to computer:
+
+    // read the mic 
     Serial.print("Mic Level "); 
     Serial.println(analogRead(sensorReading));
+
     if (buttonState == HIGH) {
         //check for noise
         if (sensorReadOver > 20 && sensorReadOver < 400) {
