@@ -29,7 +29,7 @@ After this I was hard at work trying to get the sound sensor/mic to respond to s
 ![Little-noise](https://github.com/zab3355/IGME-470/blob/main/project2/images/rednoise.png)
 
 ### Fritzing
-![Fritzing Diagram](https://github.com/zab3355/IGME-470/blob/main/project2/images/BreadBoardWiringProject2.jpg)
+![Fritzing diagram](https://github.com/zab3355/IGME-470/blob/main/project2/images/BreadBoardWiring2Project.png)
 
 
 # Citations
