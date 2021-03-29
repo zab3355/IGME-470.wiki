@@ -20,7 +20,7 @@ After this I was hard at work trying to get the sound sensor/mic to respond to s
 
 # Result
 ### Loud Noise behavior
-
+![green-noise](https://github.com/zab3355/IGME-470/blob/main/project2/images/greennoise.png)
 
 ### Medium Noise behavior
 ![Medium-Noise](https://github.com/zab3355/IGME-470/blob/main/project2/images/whitenoise.png)
