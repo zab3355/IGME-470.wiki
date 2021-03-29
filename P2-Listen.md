@@ -22,6 +22,7 @@ After this I was hard at work trying to get the sound sensor/mic to respond to s
 
 # Result
 ### Loud Noise behavior
+_Lights very dim I might have to change the LED_
 ![green-noise](https://github.com/zab3355/IGME-470/blob/main/project2/images/greennoise.png)
 
 ### Medium Noise behavior
