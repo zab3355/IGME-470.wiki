@@ -32,9 +32,13 @@ After this I was hard at work trying to get the sound sensor/mic to respond to s
 ![Fritzing Diagram](https://github.com/zab3355/IGME-470/blob/main/project2/images/BreadBoardWiringProject2.jpg)
 
 
+# Citations
+* Arduino Sound Sensor Lecture
+* Knock sensor tutorial
+* Code from class
+
 # Code
-`/* LED connected to digital pins */
-const int ledPinRed = 3;     
+`const int ledPinRed = 3;     
 const int ledPinWhite = 4; 
 const int ledPinGreen = 5; 
 
@@ -114,9 +118,4 @@ void loop() {
       digitalWrite(ledPinWhite, LOW);    
      }
 
-}`
-
-# Citations
-* Arduino Sound Sensor Lecture
-* Knock sensor tutorial
-* Code from class
+}
