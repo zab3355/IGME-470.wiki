@@ -68,17 +68,13 @@ void setup() {
 }
 
 void loop() {
-  //read analog and digital sensors
-  sensorReading = analogRead(mic);
-  buttonState = digitalRead(buttonPin);
-  
-   sensorReadOver = analogRead(sensorReading);
-    
-  // read the mic and always send it to computer:
-  Serial.print("Mic Level "); 
-
+     //read analog and digital sensors
+    sensorReading = analogRead(mic);
+    buttonState = digitalRead(buttonPin);
+    sensorReadOver = analogRead(sensorReading);
+    // read the mic and always send it to computer:
+    Serial.print("Mic Level "); 
     Serial.println(analogRead(sensorReading));
-     
     if (buttonState == HIGH) {
         //check for noise
         if (sensorReadOver > 20 && sensorReadOver < 400) {
@@ -117,5 +113,4 @@ void loop() {
       digitalWrite(ledPinGreen, LOW);          
       digitalWrite(ledPinWhite, LOW);    
      }
-
 }
