@@ -16,17 +16,105 @@ I then decided to get the LED's to light up based off of noise. I was having tro
 
 ![Working_LED-circuit](https://github.com/zab3355/IGME-470/blob/main/project2/images/Screenshot_3.png)
 
-After this I was hard at work trying to get the sound sensor/mic to respond to sound upon a button press and to change the LED color dependent on how loud my music was getting.
+After this I was hard at work trying to get the sound sensor/mic to respond to sound upon a button press and to change the LED color dependent on how loud my music was getting. This was and still is a bit of a buggy process as the mic had a bit of delay with getting the sound sensor reading back, so I added delays to the LED's. I'm still working on fixing this up as it's a bit buggy and sometimes doesn't work properly. I also might have had a malfunction with my USB Port but also looking into this.
 
 # Result
+### Loud Noise behavior
+
+
+### Medium Noise behavior
+![Medium-Noise](https://github.com/zab3355/IGME-470/blob/main/project2/images/whitenoise.png)
+
+### Little Noise behavior
+![Little-noise](https://github.com/zab3355/IGME-470/blob/main/project2/images/rednoise.png)
+
 ### Fritzing
 ![Fritzing Diagram](https://github.com/zab3355/IGME-470/blob/main/project2/images/BreadBoardWiringProject2.jpg)
 
-### Board
-
 
 # Code
+`/* LED connected to digital pins */
+const int ledPinRed = 3;     
+const int ledPinWhite = 4; 
+const int ledPinGreen = 5; 
 
+/* Analog Pins */
+const int buttonPin = 16;    
+const int mic = A3; 
+
+//from knock sensor tutorial
+unsigned long lastSensorRead = 0;  // the last time the sensor was read
+
+// variables will change:
+int buttonState = 0;         // variable for reading the pushbutton status
+int sensorReading = 0;      // variable to store the value read from the sensor pin
+
+int sensorReadOver = 0;      
+
+void setup() {
+  //LED Setup
+  pinMode(ledPinRed, OUTPUT);
+  pinMode(ledPinGreen, OUTPUT);
+  pinMode(ledPinWhite, OUTPUT);
+
+  pinMode(buttonPin, INPUT);
+  
+  // use the serial port
+  Serial.begin(9600);      
+}
+
+void loop() {
+  //read analog and digital sensors
+  sensorReading = analogRead(mic);
+  buttonState = digitalRead(buttonPin);
+  
+   sensorReadOver = analogRead(sensorReading);
+    
+  // read the mic and always send it to computer:
+  Serial.print("Mic Level "); 
+
+    Serial.println(analogRead(sensorReading));
+     
+    if (buttonState == HIGH) {
+        //check for noise
+        if (sensorReadOver > 20 && sensorReadOver < 400) {
+          delay(10);
+          Serial.print("Red Low Noise"); 
+          Serial.println(analogRead(sensorReadOver));    
+          // turn LED on:
+          digitalWrite(ledPinRed, HIGH);
+          digitalWrite(ledPinGreen, LOW);          
+          digitalWrite(ledPinWhite, LOW);  
+        }
+        //check for louder noise
+        else if (sensorReadOver > 430 && sensorReadOver < 500) {
+          delay(10);
+          Serial.print("White some Noise");  
+          Serial.println(analogRead(sensorReadOver));    
+          // turn LED on:
+          digitalWrite(ledPinWhite, LOW);  
+          digitalWrite(ledPinGreen, HIGH);          
+          digitalWrite(ledPinRed, LOW);  
+        }
+         //check for super loud noise
+         else if (sensorReadOver > 500) {
+          // delay(10);      
+          Serial.print("Green Loud!");  
+          Serial.println(analogRead(sensorReadOver)); 
+          // turn LED on:
+          digitalWrite(ledPinGreen, HIGH);
+          digitalWrite(ledPinWhite, LOW);          
+          digitalWrite(ledPinRed, LOW);  
+         }
+    }
+    else {
+      // turn LED off:
+      digitalWrite(ledPinRed, LOW);
+      digitalWrite(ledPinGreen, LOW);          
+      digitalWrite(ledPinWhite, LOW);    
+     }
+
+}`
 
 # Citations
 * Arduino Sound Sensor Lecture
