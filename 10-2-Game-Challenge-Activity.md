@@ -15,5 +15,11 @@ In this activity, our group thought it would be interesting to incorporate bubbl
 # Process
 How this game would work is we start by lining the floor with bubble wrap, keep the sound sensors around it and then have the tower on a motor. This motor would lightly shake depedent on how loud the room is. If someone steps on buble wrap, you're more likely to knock over this tower, making it a unique yet different version of Jenga.
 
+# Materials Required
+* 1 sheet of bubble wrap
+* Sound sensors
+* Lots of Stress Bricks
+* A table
+
 ### Group Members
 _Steven Mills, Nana Aidoo, Zach Brown_
