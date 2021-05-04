@@ -57,32 +57,47 @@ Currently I have a few ideas for this project. Working on getting a serial conne
 
 # Aspects of Meaning
 
-### Accomplish
+### Accomplishment
+**7/10** Someone could feel a sense of accomplishment after a button push or a successful connection.
 
 ### Beauty
+**7/10** If completed the light show or features will look nice.
 
 ### Community
+**1/10** Two computers aren't really a community I don't think in this case.
 
 ### Creation
+**9/10** I believe that connecting an Arduino and Raspberry Pi together to do something unique is original as well as being able to do commands/press buttons to perform actions from this as well.
 
 ### Duty
+**0/10** Don't know where duty would fall here.
 
 ### Enlightenment
+**9/10** It will be interesting and fascinating how these two machines operate and command eachother.
 
 ### Freedom
+**1/10** Web learning and connecting to the internet yes, but nothing besides that.
 
 ### Harmony
+**5/10** The light show will have harmony and balance to it. Should have a unique aesthetic.
 
 ### Justice
+**6/10** Broad audience in this case, encapsulating both Arduino and Raspberry Pi fans.
 
 ### Oneness
+**3/10** Sort of has a sense of oneness when not just using and programming one machine.
 
 ### Redemption
+**5/10** Could be interesting to show to others and bring about enlightenment.
 
 ### Security
+**5/10** I'd say there will be security when it comes to connecting to the internet in these cases.
 
 ### Truth
+**2/10** Shows the relationship between two machines and how they interact?
 
 ### Validation
+**8/10** Recognizing each device and parts connected.
 
 ### Wonder
+**10/10** Lots to uncover and it's been exciting so far to research such an expansive topic and project like this. 
