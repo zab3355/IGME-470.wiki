@@ -8,7 +8,7 @@ I first had to wipe the dust off of my old Raspberry Pi 3 and get LED's to light
 After this I added a button to my Raspberry Pi for when the button is pressed, the LED's light up. This was supposed to be sent to serial whenever the button was pressed and the Arduino could possibly receive it ideally.
 
 
-After this I was looking up ways 
+After this I setup my Arduino onto the Raspberry Pi.
 
 # Code
 ### Arduino
