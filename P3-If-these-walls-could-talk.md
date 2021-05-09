@@ -14,10 +14,15 @@ After this I decided to just try to connect serial connections between the two d
 
 I then added some LED's and sensors.
 
-# Photos of Final Product
+# Result
 
 
 # Fritzing
+
+# Citations
+* https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins
+* https://www.makeuseof.com/beginners-guide-to-raspberry-pi-breadboarding-with-simon/
+* https://www.raspberrypi.org/documentation/raspbian/updating.md
 
 # Code
 ### Arduino
@@ -25,7 +30,4 @@ I then added some LED's and sensors.
 ### Raspberry Pi 
 
 
-# References
-* https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins
-* https://www.makeuseof.com/beginners-guide-to-raspberry-pi-breadboarding-with-simon/
-* https://www.raspberrypi.org/documentation/raspbian/updating.md
+
