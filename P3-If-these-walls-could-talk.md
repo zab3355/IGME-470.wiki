@@ -35,7 +35,7 @@ I decided to go with two temperature sensors and added an LED connection to this
 * https://www.makeuseof.com/beginners-guide-to-raspberry-pi-breadboarding-with-simon/
 * https://www.raspberrypi.org/documentation/raspbian/updating.md
 * Arduino Wifi Client tutorial written by Carlos Castellanos
-* https://www.raspberrypi.org/forums/viewtopic.php?t=276474 (For Raspberry Pi Python Wifi connection)
+* https://www.raspberrypi.org/forums/viewtopic.php?t=276474 (Used for Raspberry Pi Wifi connection)
 
 # Code
 ### Arduino
