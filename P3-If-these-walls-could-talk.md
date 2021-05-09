@@ -8,11 +8,16 @@ I first had to wipe the dust off of my old Raspberry Pi 3 and get LED's to light
 After this I added a button to my Raspberry Pi for when the button is pressed, the LED's light up. This was supposed to be sent to serial whenever the button was pressed and the Arduino could possibly receive it ideally.
 
 
-After this I setup my Arduino onto the Raspberry Pi. I had to make sure blink would work on my Arduino which took quite a bit of work due to the old Linux version on my Raspberry Pi. I worked to update this as well as test a simple serial script for this and tested a temperature sensor from my Raspberry Pi in order to see if this connection was working.
+After this I setup my Arduino onto the Raspberry Pi. I had to make sure blink would work on my Arduino which took quite a bit of work due to the old Linux version on my Raspberry Pi. The SAMD Board Manager plugin wouldn't work for my version of Linux, so this was a necessary step. I worked to update this as well as test a simple serial script for this and tested a temperature sensor from my Raspberry Pi in order to see if this connection was working.
 
 After this I decided to just try to connect serial connections between the two devices. Each device is able to read whatever is within the serial port. I tested this with wireless connections as well since both serial connections are connected. 
 
 I then added some LED's and sensors.
+
+# Photos of Final Product
+
+
+# Fritzing
 
 # Code
 ### Arduino
@@ -23,3 +28,4 @@ I then added some LED's and sensors.
 # References
 * https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins
 * https://www.makeuseof.com/beginners-guide-to-raspberry-pi-breadboarding-with-simon/
+* https://www.raspberrypi.org/documentation/raspbian/updating.md
