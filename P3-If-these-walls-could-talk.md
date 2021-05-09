@@ -34,6 +34,7 @@ I decided to go with two temperature sensors and added an LED connection to this
 * https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins
 * https://www.makeuseof.com/beginners-guide-to-raspberry-pi-breadboarding-with-simon/
 * https://www.raspberrypi.org/documentation/raspbian/updating.md
+* https://www.raspberrypi.org/forums/viewtopic.php?t=111882 (For sending data over serial)
 * Arduino Wifi Client tutorial written by Carlos Castellanos
 * https://www.raspberrypi.org/forums/viewtopic.php?t=276474 (Used for Raspberry Pi Wifi connection)
 
