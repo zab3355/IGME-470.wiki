@@ -26,16 +26,20 @@ I decided to go with two temperature sensors and added an LED connection to this
 
 # Fritzing
 ### Arduino
-
+![Arduino-Frtizing](https://github.com/zab3355/IGME-470/blob/main/project3/images/arduinoFrtizing.jpg)
 ### Raspberry Pi
+![Raspberry-Pi-Fritzing](https://github.com/zab3355/IGME-470/blob/main/project3/images/raspberrypiFritzing.jpg)
 
 # Citations
 * https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins
 * https://www.makeuseof.com/beginners-guide-to-raspberry-pi-breadboarding-with-simon/
 * https://www.raspberrypi.org/documentation/raspbian/updating.md
+* Arduino Wifi Client tutorial written by Carlos Castellanos
+* https://www.raspberrypi.org/forums/viewtopic.php?t=276474 (For Raspberry Pi Python Wifi connection)
 
 # Code
 ### Arduino
+
 
 ### Raspberry Pi 
 
