@@ -46,7 +46,7 @@ The result is able to have a serial connection showing the temperature, LEDS lit
 ### Raspberry Pi 
 
 ````
- import RPi.GPIO as GPIO
+import RPi.GPIO as GPIO
 
 import Adafruit_GPIO.SPI as SPI
 
@@ -306,6 +306,3 @@ void httpRequest() {
     Serial.println("Connection to outside server failed");
   }
 }
-
-
-
