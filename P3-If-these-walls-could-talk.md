@@ -43,6 +43,77 @@ The result is able to have a serial connection showing the temperature, LEDS lit
 * https://www.raspberrypi.org/forums/viewtopic.php?t=276474 (Used for Raspberry Pi Wifi connection)
 
 # Code
+
+### Raspberry Pi 
+
+````
+ import RPi.GPIO as GPIO
+
+import Adafruit_GPIO.SPI as SPI
+
+import time
+import socket
+import re
+import serial 
+
+GPIO.setmode(GPIO.BOARD)
+GPIO.setwarnings(False)
+
+port = 61650
+address = '127.0.0.1'
+connections = []
+
+blue = 26
+yellow = 19
+green = 13
+
+sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+
+GPIO.setup(blue, GPIO.OUT)
+GPIO.setup(yellow, GPIO.OUT)
+GPIO.setup(green, GPIO.OUT)
+GPIO.setup(31, GPIO.IN, pull_up_down=GPIO.PUD_UP)
+
+buttonPressed = True
+
+try:
+    serverAddress = (address, port)
+    sock.bind(serverAddress)
+    sock.listen(5)
+
+    while True:
+        print('Waiting for connection')
+        connection, client = sock.accept()
+        print deviceConnection(connection, client)
+        GPIO.output(blue, GPIO.HIGH)
+        GPIO.output(yellow, GPIO.HIGH)
+        GPIO.output(green, GPIO.HIGH)
+        time.sleep(3)
+        ser = serial.Serial(port, 9600)
+        while True:
+            read_serial = ser.readLine()
+            print read_serial
+            
+        connection.sendall('Raspbery Pi LEDs!'.encode())
+
+finally:
+    for index in connections:
+        index.connection.close()
+while buttonPressed:
+    ledButtonState = GPIO.input(31)
+    if ledButtonState == 0:
+
+
+        GPIO.output(blue, GPIO.HIGH)
+        GPIO.output(yellow, GPIO.HIGH)
+        GPIO.output(green, GPIO.HIGH)
+        time.sleep(3)
+        print "LEDs on"
+        print "LEDs off"
+        GPIO.output(blue,GPIO.LOW)
+        GPIO.output(yellow,GPIO.LOW)
+        GPIO.output(green,GPIO.LOW)
+
 ### Arduino
 ````
 #include <SPI.h>
@@ -235,75 +306,6 @@ void httpRequest() {
     Serial.println("Connection to outside server failed");
   }
 }
-``
-### Raspberry Pi 
 
-````
- import RPi.GPIO as GPIO
-
-import Adafruit_GPIO.SPI as SPI
-
-import time
-import socket
-import re
-import serial 
-
-GPIO.setmode(GPIO.BOARD)
-GPIO.setwarnings(False)
-
-port = 61650
-address = '127.0.0.1'
-connections = []
-
-blue = 26
-yellow = 19
-green = 13
-
-sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
-
-GPIO.setup(blue, GPIO.OUT)
-GPIO.setup(yellow, GPIO.OUT)
-GPIO.setup(green, GPIO.OUT)
-GPIO.setup(31, GPIO.IN, pull_up_down=GPIO.PUD_UP)
-
-buttonPressed = True
-
-try:
-    serverAddress = (address, port)
-    sock.bind(serverAddress)
-    sock.listen(5)
-
-    while True:
-        print('Waiting for connection')
-        connection, client = sock.accept()
-        print deviceConnection(connection, client)
-        GPIO.output(blue, GPIO.HIGH)
-        GPIO.output(yellow, GPIO.HIGH)
-        GPIO.output(green, GPIO.HIGH)
-        time.sleep(3)
-        ser = serial.Serial(port, 9600)
-        while True:
-            read_serial = ser.readLine()
-            print read_serial
-            
-        connection.sendall('Raspbery Pi LEDs!'.encode())
-
-finally:
-    for index in connections:
-        index.connection.close()
-while buttonPressed:
-    ledButtonState = GPIO.input(31)
-    if ledButtonState == 0:
-
-
-        GPIO.output(blue, GPIO.HIGH)
-        GPIO.output(yellow, GPIO.HIGH)
-        GPIO.output(green, GPIO.HIGH)
-        time.sleep(3)
-        print "LEDs on"
-        print "LEDs off"
-        GPIO.output(blue,GPIO.LOW)
-        GPIO.output(yellow,GPIO.LOW)
-        GPIO.output(green,GPIO.LOW)
 
 
