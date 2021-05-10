@@ -1,5 +1,5 @@
 # Goal
-I originally had the idea to connect an Arduino to a Raspberry Pi. It deemed to be difficult due to not having the parts to properly connect the Arduino and Raspberry Pi over Wifi, after looking through various tutorials. I decided instead to have both of these devices interact in some capacity using Serial. The original idea of this would be to have a Raspberry Pi be able to view and modify what an Arduino can do and vice versa, but only got so far with it.
+I originally had the idea to connect an Arduino to a Raspberry Pi. It deemed to be difficult due to not having the parts to properly connect the Arduino and Raspberry Pi over Wifi. I decided to make a dual weather machine with lights indicating originally the temperature dependent on what the Arduino serial said. I was not able to have the Raspberry Pi read the Arduino's serial monitor due to issues with my Linux OS on the Raspberry Pi 3 I own. I was able to tell if the Raspberry Pi existed on my network through adding the connection to my existing IP and port. 
 
 # Process
 I first had to wipe the dust off of my old Raspberry Pi 3 and get LED's to light up. This was done using a simple blink program using Python 2 and GPIO (Raspberry Pi equivalent of digital). 
