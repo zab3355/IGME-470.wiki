@@ -7,10 +7,9 @@ I first had to wipe the dust off of my old Raspberry Pi 3 and get LED's to light
 
 After this I added a button to my Raspberry Pi for when the button is pressed, the LED's light up. This was supposed to be sent to serial whenever the button was pressed and the Arduino could receive it. This is how an LED behaves when the button is pressed.
 
+![button pressed](https://github.com/zab3355/IGME-470/blob/main/project3/images/raspberryPibuttonpress.jpg)
 
-
-After this I setup my Arduino onto the Raspberry Pi. I had to make sure blink would work on my Arduino which took quite a bit of work due to the old Linux version on my Raspberry Pi. The SAMD Board Manager plugin wouldn't work for my version of Linux, so t
-his was a necessary step. I also had to install Adafruit SAMD board plugins to get this working properly due to running this on the Arduino editor.
+After this I setup my Arduino onto the Raspberry Pi. I had to make sure blink would work on my Arduino which took quite a bit of work due to the old Linux version on my Raspberry Pi. The SAMD Board Manager plugin wouldn't work for my version of Linux, so this was a necessary step. I also had to install Adafruit SAMD board plugins to get this working properly due to running this on the Arduino editor.
 ![Raspberry Pi Updating](https://github.com/zab3355/IGME-470/blob/main/project3/images/raspberrypiupdate.jpg)
 
 I worked to update this as well as test a simple serial script for this and tested a temperature sensor from my Raspberry Pi in order to see if this connection was working.
