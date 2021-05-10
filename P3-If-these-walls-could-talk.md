@@ -44,7 +44,7 @@ The result is able to have a serial connection showing the temperature, LEDS lit
 
 # Code
 ### Arduino
-``
+````
 #include <SPI.h>
 #include <WiFiNINA.h>
 
