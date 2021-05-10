@@ -40,6 +40,9 @@ The result is able to have a serial connection showing the temperature, LEDS lit
 * https://www.raspberrypi.org/forums/viewtopic.php?t=111882 (For sending data over serial, used in Raspberry Pi code)
 * Arduino Wifi Client tutorial written by Carlos Castellanos and W Michelle Harris
 * https://www.raspberrypi.org/forums/viewtopic.php?t=276474 (Used for Raspberry Pi Wifi connection)
+* https://www.arduino.cc/en/Tutorial/LibraryExamples/WiFiNINAWiFiWebClient
+* https://www.youtube.com/watch?v=3QSsnnbJYFc (One tutorial I followed on Serial connection)
+* https://roboticsbackend.com/raspberry-pi-arduino-serial-communication/
 
 # Code
 
