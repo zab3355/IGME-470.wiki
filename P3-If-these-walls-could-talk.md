@@ -2,7 +2,7 @@
 I originally had the idea to connect an Arduino to a Raspberry Pi. It deemed to be difficult due to not having the parts to properly connect the Arduino and Raspberry Pi over Wifi. I decided to make a dual weather machine with lights indicating originally the temperature dependent on what the Arduino serial said. I was not able to have the Raspberry Pi read the Arduino's serial monitor due to issues with my Linux OS on the Raspberry Pi 3 I own. I was able to tell if the Raspberry Pi existed on my network through adding the connection to my existing IP and port. 
 
 # Process
-I first had to wipe the dust off of my old Raspberry Pi 3 and get LED's to light up. This was done using a simple blink program using Python 2 and GPIO (Raspberry Pi equivalent of digital). 
+I first had to wipe the dust off of my old Raspberry Pi 3. I followed various tutorials and looked over various ways to possibly do this. To start I had to get LED's to light up. This was done using a simple blink program using Python 2 and GPIO (Raspberry Pi equivalent of digital). 
 ![LED Light up Raspberry Pi](https://github.com/zab3355/IGME-470/blob/main/project3/images/raspberrypiled.jpg)
 
 After this I added a button to my Raspberry Pi for when the button is pressed, the LED's light up. This was supposed to be sent to serial whenever the button was pressed and the Arduino could receive it. This is how an LED behaves when the button is pressed.
